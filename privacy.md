@@ -57,11 +57,16 @@ get a copy of it or have it deleted.
 | LFG posts: the server, channel and message IDs of the card, what it's for (activity, zone and tier), start time, squad roles, minimum fit rating, your note, your callsign if given, and when it was posted, bumped, expires or closed | To post the squad card, keep it up to date, expire it and let you bump it. |
 | LFG sign-ups: which post, the role or "maybe", the build you chose to bring (its ship and the game's fit rating are shown; the build stays as private as it was), your callsign if given, and when | To show who's in the squad. |
 | Your in-game callsign, if you type one | To fill it in next time. It's what you typed: Drydock doesn't check it with the game or link it to a pilot. |
-| Server LFG settings: the server ID, its LFG channel and ping role, and who last changed them | To post a server's LFG cards where its managers chose. |
+| Server LFG settings: the server ID, its LFG channel and ping role, what may be posted there (activities, squad roles, tiers, how far ahead), and who last changed them | To post a server's LFG cards where its managers chose, and to keep to their rules. |
 
 **The message you inspect.** If you use **Inspect fit** on a message (right-click, Apps),
 Discord sends us that one message so we can find a fit in it (in its text or in an attached
 `.txt` file). We save the fit we find as a shared fit, and nothing else from the message.
+
+**Your roles in a server, for LFG.** When you open LFG in the Activity, Drydock's bot asks
+Discord whether you're a member of that server and which of its roles you have, to work out
+whether you can see its posts and change its LFG settings. That answer is kept in memory for
+about a minute and is never stored.
 
 **Messages from the bot.** When your LFG post expires, Drydock's bot sends you one direct
 message with a Bump button. It doesn't store that message or read your replies. If your
