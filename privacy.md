@@ -34,6 +34,8 @@ get a copy of it or have it deleted.
 - **Mission plans**: anyone who has a plan's link and signs in can open it and see who is
   in it (Discord name and avatar) and the fit each person brings. Kill records are used
   only as totals for a breach (how ships lost there were rated), never about a pilot.
+- **Co-fit (help sessions)**: anyone who has a session's link and signs in can see the fit,
+  who is in it, and the notes and suggestions people leave there, with their names.
 - We **do not read or store your messages**, except the single message you ask us to inspect
   (see section 2), and we do not ask for your email address.
 - Drydock **does not link your Discord account to a Citadel pilot**. Kill and pilot lookups
@@ -63,6 +65,8 @@ get a copy of it or have it deleted.
 | Usage counts: how many times each command, button and page of the API was used per day, how many failed and how long they took, and daily totals (people active, builds, companies, servers with the bot) | To see what's used, find what breaks, and size the service. These are counts only: no user IDs, server IDs, names or message content are in them. Kept 400 days. |
 | Mission plans: the name, the breach picked, who can join (anyone with the link, or people the owner approves), whether members' Discord status may name it (off unless the owner allows it), and when it was made and changed | To show the plan to the people you share it with. |
 | Plan seats: which plan, your seat, the fit you bring (a copy of it, and which of your builds it came from), and when you changed it; for someone not on Drydock, the name the plan's owner typed for them | To show the squad side by side and compare the ships. |
+| Co-fit sessions: the title, the fit as it is now, the plan or build it came from, and when it was made and changed; who has helped (opened it while signed in) | To let you and the people you invite work on one fit. |
+| Co-fit suggestions and notes: your suggested fit, the fit you started from and your note, or a note pinned to a cell; whether it was accepted, skipped or withdrawn; and when | To show the fit's owner what you suggest, and everyone your notes. |
 | Requests to join a plan: which plan, the fit you'd bring, and when you asked | So the plan's owner can let you in. |
 | Server LFG settings: the server ID, its LFG channel and ping role, what may be posted there (activities, squad roles, tiers, how far ahead), and who last changed them | To post a server's LFG cards where its managers chose, and to keep to their rules. |
 
@@ -139,6 +143,10 @@ holds your session token.
   itself; a private build's name and notes stay private). The plan's owner sees who asked to
   join; nobody else does. The owner can remove anyone from a seat. While you have a plan open,
   others who have it open see your name and avatar under "Here now"; this isn't stored.
+- **Co-fit sessions** are visible to anyone signed in who has the session's link: the fit,
+  its owner's name, everyone's notes and suggestions with their names and avatars, and,
+  while you have it open, your name and the cell you're looking at (not stored). Only the
+  owner changes the fit; they can delete anyone's notes.
 - **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
   message that anyone in that channel can see.
 - **When you share a card to Discord** from the Activity, Drydock uploads the card image to
@@ -174,6 +182,7 @@ We may also disclose data where the law requires it.
 | A comment you delete | Its text is erased straight away. If it has replies, an empty placeholder stays so the replies keep their place. |
 | Sign-in sessions | 30 days, or until you sign out. |
 | LFG posts and their sign-ups | A post takes sign-ups until an hour after its start time (up to a day with bumps). Posts and sign-ups are deleted 30 days after they were posted. The card in Discord is a Discord message and stays until someone deletes it. |
+| Co-fit sessions, with their suggestions and notes | Until the session's owner deletes it, or 90 days after anyone last changed it, when it is deleted. Notes can be deleted by their author or the owner at any time. |
 | Mission plans, seats and requests | Until the plan's owner deletes the plan, or 90 days after anyone last changed it, when it is deleted. Leaving a plan removes your seat or request at once. |
 | Server LFG settings | While the server uses LFG. Deleted when a manager of that server asks. |
 | Reports | While Drydock operates, as a record of moderation. Deleted with your account. |
@@ -204,13 +213,14 @@ you are in the EU or UK, you can also complain to your local data protection aut
 **What deletion removes:** your account, sign-ins, builds (with their versions, votes and
 comments), your votes and comments everywhere, your reports, your company memberships, and
 any company you own (its members keep their own builds), your LFG posts and sign-ups, the
-mission plans you own, your seats and requests in other people's plans, and your callsign. Vote and comment counts on other
+mission plans you own, your seats and requests in other people's plans, the co-fit sessions
+you own, your suggestions and notes in others' sessions, and your callsign. Vote and comment counts on other
 people's builds are recalculated. Messages already posted in Discord channels are stored by
 Discord, not by us.
 
 **What a copy contains:** your account, builds and versions, votes, comments, reports,
-companies and memberships, LFG posts and sign-ups, mission plans, seats and requests, and your
-callsign, as a JSON file.
+companies and memberships, LFG posts and sign-ups, mission plans, seats and requests, co-fit
+sessions, suggestions and notes, and your callsign, as a JSON file.
 
 ---
 
