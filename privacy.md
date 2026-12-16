@@ -36,6 +36,9 @@ get a copy of it or have it deleted.
   only as totals for a breach (how ships lost there were rated), never about a pilot.
 - **Co-fit (help sessions)**: anyone who has a session's link and signs in can see the fit,
   who is in it, and the notes and suggestions people leave there, with their names.
+- **Discord status (off unless you turn it on)**: in the Activity you can let Drydock add what
+  you're doing to your Discord status ("Fitting a SERAPH"). We store only your choice; Discord
+  shows the status to the people who can see yours.
 - We **do not read or store your messages**, except the single message you ask us to inspect
   (see section 2), and we do not ask for your email address.
 - Drydock **does not link your Discord account to a Citadel pilot**. Kill and pilot lookups
@@ -66,6 +69,7 @@ get a copy of it or have it deleted.
 | Mission plans: the name, the breach picked, who can join (anyone with the link, or people the owner approves), whether members' Discord status may name it (off unless the owner allows it), and when it was made and changed | To show the plan to the people you share it with. |
 | Plan seats: which plan, your seat, the fit you bring (a copy of it, and which of your builds it came from), and when you changed it; for someone not on Drydock, the name the plan's owner typed for them | To show the squad side by side and compare the ships. |
 | Co-fit sessions: the title, the fit as it is now, the plan or build it came from, and when it was made and changed; who has helped (opened it while signed in) | To let you and the people you invite work on one fit. |
+| Your Discord status setting: off, basic or detailed (off unless you change it) | To set your status the way you chose. The status itself is sent to Discord while you use the Activity and isn't stored by us. |
 | Co-fit suggestions and notes: your suggested fit, the fit you started from and your note, or a note pinned to a cell; whether it was accepted, skipped or withdrawn; and when | To show the fit's owner what you suggest, and everyone your notes. |
 | Requests to join a plan: which plan, the fit you'd bring, and when you asked | So the plan's owner can let you in. |
 | Server LFG settings: the server ID, its LFG channel and ping role, what may be posted there (activities, squad roles, tiers, how far ahead), and who last changed them | To post a server's LFG cards where its managers chose, and to keep to their rules. |
@@ -147,6 +151,12 @@ holds your session token.
   its owner's name, everyone's notes and suggestions with their names and avatars, and,
   while you have it open, your name and the cell you're looking at (not stored). Only the
   owner changes the fit; they can delete anyone's notes.
+- **Your Discord status**, if you turn it on: Discord shows it to whoever can see your status
+  (for example friends and people in your servers). *Basic* says what you're doing in Drydock
+  (fitting a ship and which hull, browsing builds, planning a mission). *Detailed* adds your
+  build's rating and, for a mission plan whose owner allows it, the breach and how many are in
+  the squad. Turning it on asks Discord for permission to set your activity; you can turn it
+  off in Drydock, and remove the permission in Discord's Authorized Apps settings.
 - **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
   message that anyone in that channel can see.
 - **When you share a card to Discord** from the Activity, Drydock uploads the card image to
