@@ -57,6 +57,7 @@ get a copy of it or have it deleted.
 | LFG posts: the server, channel and message IDs of the card, what it's for (activity, zone and tier), start time, squad roles, minimum fit rating, your note, your callsign if given, and when it was posted, bumped, expires or closed | To post the squad card, keep it up to date, expire it and let you bump it. |
 | LFG sign-ups: which post, the role or "maybe", the build you chose to bring (its ship and the game's fit rating are shown; the build stays as private as it was), your callsign if given, and when | To show who's in the squad. |
 | Your in-game callsign, if you type one | To fill it in next time. It's what you typed: Drydock doesn't check it with the game or link it to a pilot. |
+| Usage counts: how many times each command, button and page of the API was used per day, how many failed and how long they took, and daily totals (people active, builds, companies, servers with the bot) | To see what's used, find what breaks, and size the service. These are counts only: no user IDs, server IDs, names or message content are in them. Kept 400 days. |
 | Server LFG settings: the server ID, its LFG channel and ping role, what may be posted there (activities, squad roles, tiers, how far ahead), and who last changed them | To post a server's LFG cards where its managers chose, and to keep to their rules. |
 
 **The message you inspect.** If you use **Inspect fit** on a message (right-click, Apps),
@@ -100,7 +101,8 @@ holds your session token.
 - Voice data, presence, your server list, your roles, or server member lists. Drydock uses
   no privileged Gateway Intents and never connects to Discord's Gateway. For LFG it keeps
   only the IDs listed above (the server, its LFG channel and ping role, and its cards).
-- Analytics or tracking. Drydock has no analytics, ads or third-party trackers.
+- Analytics or tracking by anyone else. Drydock has no ads or third-party trackers; its only
+  usage figures are the counts in section 2, kept in its own database.
 
 ---
 
@@ -164,6 +166,7 @@ We may also disclose data where the law requires it.
 | Server LFG settings | While the server uses LFG. Deleted when a manager of that server asks. |
 | Reports | While Drydock operates, as a record of moderation. Deleted with your account. |
 | Shared fits | While Drydock operates. They are not tied to an account. |
+| Usage counts | 400 days. They contain no personal data. |
 | Application logs | Short-lived; they rotate with the hosting provider. They do not include your user ID. |
 
 ---
