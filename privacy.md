@@ -137,7 +137,8 @@ holds your session token.
 - **Mission plans** are visible to anyone signed in who has the plan's link: its name and
   breach, everyone's Discord name and avatar, and the fit each person brings (the fit
   itself; a private build's name and notes stay private). The plan's owner sees who asked to
-  join; nobody else does. The owner can remove anyone from a seat.
+  join; nobody else does. The owner can remove anyone from a seat. While you have a plan open,
+  others who have it open see your name and avatar under "Here now"; this isn't stored.
 - **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
   message that anyone in that channel can see.
 - **When you share a card to Discord** from the Activity, Drydock uploads the card image to
