@@ -1,0 +1,209 @@
+---
+title: Privacy Policy
+permalink: /privacy/
+---
+
+# Privacy Policy for Drydock
+
+**Effective date:** 15 December 2026
+**Last updated:** 15 December 2026
+
+Drydock ("the app", "we", "us") is a fan-made companion for the game Citadel, made and
+operated by c³d. It runs in Discord (as an Activity and as commands) and on the web. This
+policy explains what Drydock stores, why, who sees it, how long it is kept, and how you can
+get a copy of it or have it deleted.
+
+**Contact for all privacy requests: me@noita.dev**
+
+---
+
+## 1. Summary
+
+- When you use Drydock in Discord, Discord tells us **who you are** (your user ID, username,
+  display name and avatar). We store that, and what you make in Drydock: your **builds**,
+  your **votes**, your **comments**, any **reports** you send, and the **companies** you
+  create or join.
+- **New builds are private**: only you can see them. If you make a build hidden (anyone with
+  the link) or public (listed on the Builds board), **its name, notes, fit and your display
+  name are shown to others**, along with its votes and comments. Comments show your display
+  name and avatar.
+- We **do not read or store your messages**, except the single message you ask us to inspect
+  (see section 2), and we do not ask for your email address.
+- Drydock **does not link your Discord account to a Citadel pilot**. Kill and pilot lookups
+  read the game's public data on demand.
+- We **do not sell your data**, use it for advertising, or use it to train machine learning
+  or AI models.
+- You can **get a copy of your data or have it deleted** at any time (section 8).
+
+---
+
+## 2. What we store
+
+| Data | Why |
+|---|---|
+| Discord user ID, username, display name and avatar, and when you first and last used Drydock | To know who you are, and to show your name by your builds and comments. Refreshed when you use a command, a button or the Activity. |
+| A sign-in session: a one-way hash of a random token, and when it expires (30 days) | To keep you signed in to the Activity without asking Discord each time. |
+| Builds: name, notes, tags, the fit, which ship, every saved version (with who saved it and an optional note), who can see it (private, hidden or public), the company it's shared with, and when it was made, changed and first made public | To keep your builds and their history, and to show them to the people you chose. |
+| Fits shared by link: the fit, the ship, an optional name you give it, and the game version | To show the fit card at its link. Shared fits are not tied to an account and anyone with the link can open them. |
+| Votes: which build, up or down, the build's version at the time, and when | To count votes. Only the totals are shown; who voted which way is not. |
+| Comments: the text, the build and version it's about, the comment it replies to, and when it was written or edited | To show the discussion on a build. |
+| Reports: what you reported, your reason, and how an admin resolved it | To review reports and keep the Builds board fair. |
+| Companies: name, tag, description, owner, members and their Drydock roles, invites (who made them, who they're for, how many uses are left, when they expire), and doctrine (which build is pinned for which squad role, and by whom) | To run companies: shared builds, roles and invites. Drydock's roles are its own and are not read from Discord. |
+| When you last opened each of your own builds | To show how many new comments it has. |
+
+**The message you inspect.** If you use **Inspect fit** on a message (right-click, Apps),
+Discord sends us that one message so we can find a fit in it (in its text or in an attached
+`.txt` file). We save the fit we find as a shared fit, and nothing else from the message.
+
+**Kills and pilots.** `/kill` and `/pilot` read public game data from Citadel's game data
+API when you ask. A fit rebuilt from a kill may be saved as a shared fit. We don't store
+which Discord user looked up which pilot.
+
+**Things held briefly in memory, never in the database:** what to open when the Activity
+starts after you press a button (up to 10 minutes); the token Discord gives each Activity
+launch, so Drydock can post in that chat when you ask (up to 14 minutes); and the Discord
+access token from signing in, used to finish signing in and, when you share a card, for that
+one request.
+
+When you sign in, Drydock asks Discord only for the `identify` permission (who you are).
+
+**On the website,** your browser keeps your unsaved fit draft and your builder preferences in
+its local storage, on your device only. If website sign-in is turned on, a sign-in cookie
+holds your session token.
+
+---
+
+## 3. What we do not store
+
+- **Message content**, other than the one message you choose to inspect (above). Drydock
+  does not request the Message Content Intent.
+- Email addresses, real names, phone numbers or payment information. Drydock has no paid
+  features.
+- Your IP address. Drydock writes no IP addresses to its database.
+- Voice data, presence, your server list, your roles, or server member lists. Drydock uses
+  no privileged Gateway Intents.
+- Analytics or tracking. Drydock has no analytics, ads or third-party trackers.
+
+---
+
+## 4. What other people can see
+
+- **Private builds** (every new build starts private): only you.
+- **Hidden builds**: anyone with the link, and the members of a company you share one with.
+  They see its name, notes, tags, fit, versions, your display name, its vote totals and its
+  comments.
+- **Public builds**: everyone, on the Builds board and on your **profile page**
+  (`/u/<your Discord user ID>`), which shows your display name, avatar and public builds. The
+  board and profiles can be read on the web without signing in.
+- **Comments** show your display name and avatar to anyone who can see that build.
+- **Votes** only count toward a build's totals; no one sees how you voted.
+- **Companies**: members see each other's names and roles, and the builds shared there.
+  Anyone can look up a company with `/company info`, which shows its name, tag, description,
+  owner's name, how many members it has, and which squad roles have doctrine (not the builds).
+- **Reports**: the person you report does not see that you reported them. Drydock's admins
+  see reports, including who sent them.
+- **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
+  message that anyone in that channel can see.
+- **When you share a card to Discord** from the Activity, Drydock uploads the card image to
+  Discord for it, using your Discord sign-in for that one request without storing it.
+
+Copies: if someone copies your hidden or public build into their own builds, their copy is
+theirs; deleting your build does not delete their copy.
+
+---
+
+## 5. Who processes your data
+
+We do not sell, rent or trade personal data. It is processed by:
+
+| Provider | Role |
+|---|---|
+| Discord, Inc. | The platform Drydock runs on. Sign-in, avatars and messages the app posts are handled by Discord under [Discord's Privacy Policy](https://discord.com/privacy). |
+| Railway Corporation | Hosts the app and its PostgreSQL database in the United States, under a Data Processing Addendum. Databases are encrypted at rest. |
+
+Drydock also reads public game data from Citadel's game data API. We send that API no
+personal data about you.
+
+We may also disclose data where the law requires it.
+
+---
+
+## 6. How long we keep it
+
+| Data | Retention |
+|---|---|
+| Your account, builds, votes, comments and company memberships | While Drydock operates, so your builds and their history keep working. Deleted on request (section 8). |
+| A build you delete | Deleted straight away, with its versions, votes and comments. Fits shared by link stay at their links. |
+| A comment you delete | Its text is erased straight away. If it has replies, an empty placeholder stays so the replies keep their place. |
+| Sign-in sessions | 30 days, or until you sign out. |
+| Reports | While Drydock operates, as a record of moderation. Deleted with your account. |
+| Shared fits | While Drydock operates. They are not tied to an account. |
+| Application logs | Short-lived; they rotate with the hosting provider. They do not include your user ID. |
+
+---
+
+## 7. Legal basis
+
+Where the GDPR or UK GDPR applies, we process personal data because it is necessary to
+provide the service you chose to use, and on the basis of our **legitimate interest** in
+running a fair, working service (counting votes, moderating comments). We process the minimum
+needed for that. You may object at any time using the contact above.
+
+---
+
+## 8. Your rights, and how to use them
+
+You can ask us for a copy of your data, to correct it, to delete it, or to restrict how we
+use it. Email **me@noita.dev** with your Discord user ID. We may ask you to confirm the
+account is yours, for example by messaging us on Discord from that account.
+
+We respond within 30 days. Repeated or excessive requests may be refused or rate limited. If
+you are in the EU or UK, you can also complain to your local data protection authority.
+
+**What deletion removes:** your account, sign-ins, builds (with their versions, votes and
+comments), your votes and comments everywhere, your reports, your company memberships, and
+any company you own (its members keep their own builds). Vote and comment counts on other
+people's builds are recalculated. Messages already posted in Discord channels are stored by
+Discord, not by us.
+
+**What a copy contains:** your account, builds and versions, votes, comments, reports,
+companies and memberships, as a JSON file.
+
+---
+
+## 9. Children
+
+Discord requires users to be at least 13, or older where local law sets a higher age.
+Drydock is not directed at children under that age. If you believe a child's data has been
+collected, contact us and we will delete it.
+
+---
+
+## 10. Security
+
+Data is held in a private PostgreSQL database with access restricted to the operator.
+Connections are encrypted in transit and the database is encrypted at rest by our hosting
+provider. Sign-in tokens are stored only as one-way hashes. Credentials are kept in
+environment variables, never in source control. No system is perfectly secure, but we take
+reasonable measures to protect what we hold.
+
+---
+
+## 11. International transfers
+
+Drydock is hosted in the United States. If you use it from elsewhere, your data is
+transferred to and processed there, under the safeguards in our hosting provider's Data
+Processing Addendum.
+
+---
+
+## 12. Changes
+
+We may update this policy as Drydock changes. The "Last updated" date will change, and
+significant changes will be announced in the app.
+
+---
+
+## 13. Contact
+
+**me@noita.dev**
