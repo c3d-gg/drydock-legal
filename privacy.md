@@ -31,6 +31,9 @@ get a copy of it or have it deleted.
   sign-ups are shown in that server's LFG channel: your Discord name, the squad role you
   picked, the ship and fit rating of the build you bring (never the build itself), and an
   in-game callsign if you choose to give one.
+- **Mission plans**: anyone who has a plan's link and signs in can open it and see who is
+  in it (Discord name and avatar) and the fit each person brings. Kill records are used
+  only as totals for a breach (how ships lost there were rated), never about a pilot.
 - We **do not read or store your messages**, except the single message you ask us to inspect
   (see section 2), and we do not ask for your email address.
 - Drydock **does not link your Discord account to a Citadel pilot**. Kill and pilot lookups
@@ -58,6 +61,9 @@ get a copy of it or have it deleted.
 | LFG sign-ups: which post, the role or "maybe", the build you chose to bring (its ship and the game's fit rating are shown; the build stays as private as it was), your callsign if given, and when | To show who's in the squad. |
 | Your in-game callsign, if you type one | To fill it in next time. It's what you typed: Drydock doesn't check it with the game or link it to a pilot. |
 | Usage counts: how many times each command, button and page of the API was used per day, how many failed and how long they took, and daily totals (people active, builds, companies, servers with the bot) | To see what's used, find what breaks, and size the service. These are counts only: no user IDs, server IDs, names or message content are in them. Kept 400 days. |
+| Mission plans: the name, the breach picked, who can join (anyone with the link, or people the owner approves), whether members' Discord status may name it (off unless the owner allows it), and when it was made and changed | To show the plan to the people you share it with. |
+| Plan seats: which plan, your seat, the fit you bring (a copy of it, and which of your builds it came from), and when you changed it; for someone not on Drydock, the name the plan's owner typed for them | To show the squad side by side and compare the ships. |
+| Requests to join a plan: which plan, the fit you'd bring, and when you asked | So the plan's owner can let you in. |
 | Server LFG settings: the server ID, its LFG channel and ping role, what may be posted there (activities, squad roles, tiers, how far ahead), and who last changed them | To post a server's LFG cards where its managers chose, and to keep to their rules. |
 
 **The message you inspect.** If you use **Inspect fit** on a message (right-click, Apps),
@@ -128,6 +134,10 @@ holds your session token.
   post. Sharing LFG posts with other servers is off; if it's offered later, it will be a
   server's choice, and other servers will see posts as "from another server", never your
   server's name.
+- **Mission plans** are visible to anyone signed in who has the plan's link: its name and
+  breach, everyone's Discord name and avatar, and the fit each person brings (the fit
+  itself; a private build's name and notes stay private). The plan's owner sees who asked to
+  join; nobody else does. The owner can remove anyone from a seat.
 - **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
   message that anyone in that channel can see.
 - **When you share a card to Discord** from the Activity, Drydock uploads the card image to
@@ -163,6 +173,7 @@ We may also disclose data where the law requires it.
 | A comment you delete | Its text is erased straight away. If it has replies, an empty placeholder stays so the replies keep their place. |
 | Sign-in sessions | 30 days, or until you sign out. |
 | LFG posts and their sign-ups | A post takes sign-ups until an hour after its start time (up to a day with bumps). Posts and sign-ups are deleted 30 days after they were posted. The card in Discord is a Discord message and stays until someone deletes it. |
+| Mission plans, seats and requests | Until the plan's owner deletes the plan, or 90 days after anyone last changed it, when it is deleted. Leaving a plan removes your seat or request at once. |
 | Server LFG settings | While the server uses LFG. Deleted when a manager of that server asks. |
 | Reports | While Drydock operates, as a record of moderation. Deleted with your account. |
 | Shared fits | While Drydock operates. They are not tied to an account. |
@@ -191,13 +202,14 @@ you are in the EU or UK, you can also complain to your local data protection aut
 
 **What deletion removes:** your account, sign-ins, builds (with their versions, votes and
 comments), your votes and comments everywhere, your reports, your company memberships, and
-any company you own (its members keep their own builds), your LFG posts and sign-ups, and
-your callsign. Vote and comment counts on other
+any company you own (its members keep their own builds), your LFG posts and sign-ups, the
+mission plans you own, your seats and requests in other people's plans, and your callsign. Vote and comment counts on other
 people's builds are recalculated. Messages already posted in Discord channels are stored by
 Discord, not by us.
 
 **What a copy contains:** your account, builds and versions, votes, comments, reports,
-companies and memberships, LFG posts and sign-ups, and your callsign, as a JSON file.
+companies and memberships, LFG posts and sign-ups, mission plans, seats and requests, and your
+callsign, as a JSON file.
 
 ---
 
