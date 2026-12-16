@@ -21,8 +21,9 @@ these Terms. If you do not agree, do not use the app.
 
 Drydock lets you build ship fits for Citadel with stats from the game's own data, save them as
 builds with versions, share them in Discord and by link, compare fits, browse, rate, comment
-on and copy other people's builds, look up ships, modules, kills and pilots, and keep a
-group's builds and doctrine in a company.
+on and copy other people's builds, look up ships, modules, kills and pilots, keep a
+group's builds and doctrine in a company, and, in servers that add Drydock's bot, post and
+join squads (LFG).
 
 ---
 
@@ -87,13 +88,25 @@ tag, if it breaks these Terms.
 
 ---
 
+## 6a. LFG
+
+LFG needs Drydock's bot in a server. A server's managers choose its LFG channel and any role
+to ping, and are responsible for those choices and for moderating posts there; they can
+close posts and remove the bot at any time. Posts and sign-ups are made by players, not by
+us. Callsigns are typed by players and are not checked: Drydock doesn't confirm who anyone is
+in the game. We aren't responsible for what happens in a squad, in Discord or in the game.
+We may close or remove any post that breaks these Terms.
+
+---
+
 ## 7. Fair play
 
 Ratings and the Builds board only mean something if they are fair. You agree not to:
 
 - Use more than one account, or coordinate with others, to push votes up or down.
 - Send false or bad-faith reports.
-- Spam comments or builds, or harass other players.
+- Spam comments, builds or LFG posts, ping people with posts that aren't real, or harass
+  other players.
 - Use scripts, bots or other automation to vote, comment, report, or pull data from Drydock
   in bulk.
 - Abuse, overload or try to disrupt the app, its website or the infrastructure it runs on,

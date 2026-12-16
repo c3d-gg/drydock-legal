@@ -27,6 +27,10 @@ get a copy of it or have it deleted.
   the link) or public (listed on the Builds board), **its name, notes, fit and your display
   name are shown to others**, along with its votes and comments. Comments show your display
   name and avatar.
+- **LFG** (looking for group): in servers that added Drydock's bot, your LFG posts and
+  sign-ups are shown in that server's LFG channel: your Discord name, the squad role you
+  picked, the ship and fit rating of the build you bring (never the build itself), and an
+  in-game callsign if you choose to give one.
 - We **do not read or store your messages**, except the single message you ask us to inspect
   (see section 2), and we do not ask for your email address.
 - Drydock **does not link your Discord account to a Citadel pilot**. Kill and pilot lookups
@@ -50,10 +54,18 @@ get a copy of it or have it deleted.
 | Reports: what you reported, your reason, and how an admin resolved it | To review reports and keep the Builds board fair. |
 | Companies: name, tag, description, owner, members and their Drydock roles, invites (who made them, who they're for, how many uses are left, when they expire), and doctrine (which build is pinned for which squad role, and by whom) | To run companies: shared builds, roles and invites. Drydock's roles are its own and are not read from Discord. |
 | When you last opened each of your own builds | To show how many new comments it has. |
+| LFG posts: the server, channel and message IDs of the card, what it's for (activity, zone and tier), start time, squad roles, minimum fit rating, your note, your callsign if given, and when it was posted, bumped, expires or closed | To post the squad card, keep it up to date, expire it and let you bump it. |
+| LFG sign-ups: which post, the role or "maybe", the build you chose to bring (its ship and the game's fit rating are shown; the build stays as private as it was), your callsign if given, and when | To show who's in the squad. |
+| Your in-game callsign, if you type one | To fill it in next time. It's what you typed: Drydock doesn't check it with the game or link it to a pilot. |
+| Server LFG settings: the server ID, its LFG channel and ping role, and who last changed them | To post a server's LFG cards where its managers chose. |
 
 **The message you inspect.** If you use **Inspect fit** on a message (right-click, Apps),
 Discord sends us that one message so we can find a fit in it (in its text or in an attached
 `.txt` file). We save the fit we find as a shared fit, and nothing else from the message.
+
+**Messages from the bot.** When your LFG post expires, Drydock's bot sends you one direct
+message with a Bump button. It doesn't store that message or read your replies. If your
+DMs are closed, it skips it.
 
 **Kills and pilots.** `/kill` and `/pilot` read public game data from Citadel's game data
 API when you ask. A fit rebuilt from a kill may be saved as a shared fit. We don't store
@@ -81,7 +93,8 @@ holds your session token.
   features.
 - Your IP address. Drydock writes no IP addresses to its database.
 - Voice data, presence, your server list, your roles, or server member lists. Drydock uses
-  no privileged Gateway Intents.
+  no privileged Gateway Intents and never connects to Discord's Gateway. For LFG it keeps
+  only the IDs listed above (the server, its LFG channel and ping role, and its cards).
 - Analytics or tracking. Drydock has no analytics, ads or third-party trackers.
 
 ---
@@ -102,6 +115,12 @@ holds your session token.
   owner's name, how many members it has, and which squad roles have doctrine (not the builds).
 - **Reports**: the person you report does not see that you reported them. Drydock's admins
   see reports, including who sent them.
+- **LFG posts** are visible to everyone who can see that server's LFG channel: the post
+  itself, and for everyone signed up, their Discord name, role, callsign if given, and the
+  ship and fit rating they're bringing. The server's managers and moderators can close a
+  post. Sharing LFG posts with other servers is off; if it's offered later, it will be a
+  server's choice, and other servers will see posts as "from another server", never your
+  server's name.
 - **What you post in Discord** (fit cards, builds, comparisons, the Builds list) is a Discord
   message that anyone in that channel can see.
 - **When you share a card to Discord** from the Activity, Drydock uploads the card image to
@@ -136,6 +155,8 @@ We may also disclose data where the law requires it.
 | A build you delete | Deleted straight away, with its versions, votes and comments. Fits shared by link stay at their links. |
 | A comment you delete | Its text is erased straight away. If it has replies, an empty placeholder stays so the replies keep their place. |
 | Sign-in sessions | 30 days, or until you sign out. |
+| LFG posts and their sign-ups | A post takes sign-ups until an hour after its start time (up to a day with bumps). Posts and sign-ups are deleted 30 days after they were posted. The card in Discord is a Discord message and stays until someone deletes it. |
+| Server LFG settings | While the server uses LFG. Deleted when a manager of that server asks. |
 | Reports | While Drydock operates, as a record of moderation. Deleted with your account. |
 | Shared fits | While Drydock operates. They are not tied to an account. |
 | Application logs | Short-lived; they rotate with the hosting provider. They do not include your user ID. |
@@ -162,12 +183,13 @@ you are in the EU or UK, you can also complain to your local data protection aut
 
 **What deletion removes:** your account, sign-ins, builds (with their versions, votes and
 comments), your votes and comments everywhere, your reports, your company memberships, and
-any company you own (its members keep their own builds). Vote and comment counts on other
+any company you own (its members keep their own builds), your LFG posts and sign-ups, and
+your callsign. Vote and comment counts on other
 people's builds are recalculated. Messages already posted in Discord channels are stored by
 Discord, not by us.
 
 **What a copy contains:** your account, builds and versions, votes, comments, reports,
-companies and memberships, as a JSON file.
+companies and memberships, LFG posts and sign-ups, and your callsign, as a JSON file.
 
 ---
 
